@@ -1,0 +1,6 @@
+# Core (loader + metrics)
+numpy>=1.21
+pandas>=1.3
+# Figures (optional): pip install -r requirements.txt then these
+matplotlib>=3.5
+scipy>=1.7

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Local dataset downloads (never commit the data)
+data/
+maris/
+*.tar
+*.csv.gz
+*.npy
+*.npz
+*.jsonl.gz
+
+# Figure outputs
+figures/out/
+*.pdf
+!docs/**/*.pdf
+
+# OS / editor
+.DS_Store
+*.swp
