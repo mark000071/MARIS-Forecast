@@ -19,10 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-------------------------------------------------------------------------------
-NOTE: This MIT license covers only the SOURCE CODE in this repository. The
-MARIS-Forecast DATASET (archived on Zenodo and mirrored on Hugging Face) is
-distributed under a separate composite data license — see LICENSE-DATA.md and
-NOTICE.md. Environmental rasters and signed-distance fields are derived from
-OpenStreetMap and remain subject to the Open Database License (ODbL).
