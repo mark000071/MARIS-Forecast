@@ -19,6 +19,7 @@ human summary.
 """
 from __future__ import annotations
 
+import os
 import csv
 import gzip
 import hashlib
@@ -30,8 +31,8 @@ ROOT = Path(__file__).resolve().parent.parent.parent
 
 
 SUBSETS_A = {
-    "DMA":     Path("/mnt/nfs/kun/DeepJSCC/ship_trajectory_datesets"),
-    "NOAA":    Path("/mnt/nfs/kun/DeepJSCC/NOAA_ship_trajectory_datasets"),
+    "DMA":     Path(os.environ.get("DMA_ROOT", "data/dma")),
+    "NOAA":    Path(os.environ.get("NOAA_ROOT", "data/noaa")),
     "Piraeus": ROOT / "Piraeus_ship_trajectory_datasets",
     "Norway":  ROOT / "norway_ship_trajectory_datasets",
 }
@@ -120,7 +121,7 @@ def main():
         ROOT / "Piraeus_ship_trajectory_datasets/data_raw/historical_osm/greece-200101.osm.pbf",
         185245296)
     report["pbfs"]["denmark-260101"] = check_pbf(
-        Path("/mnt/nfs/kun/DeepJSCC/ship_trajectory_datesets/data_raw/dma/historical_osm/denmark-260101.osm.pbf"),
+        Path(os.environ.get("DMA_ROOT", "data/dma")) / "data_raw/dma/historical_osm/denmark-260101.osm.pbf",
         480395981)
     report["pbfs"]["norway-260101"] = check_pbf(
         ROOT / "norway_ship_trajectory_datasets/data_raw/historical_osm/norway-260101.osm.pbf",

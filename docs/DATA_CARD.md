@@ -284,20 +284,22 @@ signed_dist_*.npy, augmented CSVs) are released separately on Hugging
 Face. Build pipeline + raw-source pointers are sufficient for
 reconstruction from scratch.
 
-**Licences.**
+**Licences.** (See [`../LICENSE-DATA.md`](../LICENSE-DATA.md) for the authoritative per-file mapping.)
 
-| Component                | Licence                            |
-|--------------------------|------------------------------------|
-| Pipeline code (this repo)| CC BY 4.0                          |
-| DMA AIS subset           | CC BY 4.0 (upstream)               |
-| NOAA AIS subset          | US public domain (upstream)        |
-| Piraeus AIS subset       | CC BY 4.0 (upstream Zenodo)        |
-| Norway AIS subset        | NLOD 2.0 (Kystverket)              |
-| OSM rasters / SDFs       | ODbL (© OpenStreetMap contributors)|
-| Geofabrik historical PBFs| ODbL                               |
+| Component                       | Licence                            |
+|---------------------------------|------------------------------------|
+| Source code (GitHub repo)       | **MIT**                            |
+| DMA AIS subset (trajectory cols)| **Danish PSI Act** (act 596/2005; free reuse, no warranty, no re-identification — *not* CC BY) |
+| NOAA AIS subset                 | US public domain (upstream)        |
+| Piraeus AIS subset              | CC BY 4.0 (upstream Zenodo)        |
+| Norway AIS subset               | NLOD 2.0 (Kystverket)              |
+| OSM rasters / SDFs / vectors / OSM-derived columns | **ODbL, share-alike** (© OpenStreetMap contributors) |
+| Geofabrik historical PBFs       | ODbL                               |
+| Weather / sea-state columns     | ERA5 / ECMWF (Copernicus) via Open-Meteo |
 
-Top-level `LICENSE` and `NOTICE.md` carry the full text. Each sub-dataset
-has its own `LICENSE` matching the upstream provider.
+The composite data licence and the per-file mapping are in the release's
+top-level `LICENSE` (equivalently `LICENSE-DATA.md` in the code repo) and
+`NOTICE.md`.
 
 ## Maintenance
 
@@ -341,7 +343,7 @@ truth for the 2019 trajectories.
 
 ```
 Cross-domain-datasets/
-├── LICENSE                       Top-level CC BY 4.0 + sub-licence index
+├── LICENSE                       Composite data licence + per-file mapping (see LICENSE-DATA.md)
 ├── NOTICE.md                     Required attribution lines
 ├── DATA_CARD.md                  This file
 ├── CITATION.cff                  Top-level citation

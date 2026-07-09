@@ -9,8 +9,8 @@
 # If a PID is empty or zero, the corresponding refresh is skipped.
 
 set -uo pipefail
-ROOT=/mnt/nfs/kun/DeepJSCC/Agent_paper_exp_ALL_folder/Cross-domain-datasets
-PY=/mnt/nfs/kun/conda_envs/deepjscc/bin/python
+ROOT="${MARIS_ROOT:-data}"
+PY="${PYTHON_BIN:-python3}"
 LOG_DIR=$ROOT/logs/global
 mkdir -p "$LOG_DIR"
 LOG=$LOG_DIR/post_rebuild_refresh.log
@@ -49,7 +49,7 @@ fi
 
 # ---- DMA ----
 if wait_pid "$DMA_PID" "DMA env rebuild"; then
-  DMA=/mnt/nfs/kun/DeepJSCC/ship_trajectory_datesets
+  DMA="${DMA_ROOT:-data/dma}"
   $PY $ROOT/scripts/extras/stage_17_osm_temporal_consistency.py \
     --track-root  $DMA/multi_type_mini_bench_build/standard_track_v1 \
     --context-root $DMA/multi_type_mini_bench_build/standard_track_v1/context_v1 \

@@ -67,12 +67,12 @@ NEW_COLS = [
 
 SUBSETS = {
     "DMA":     {
-        "root":         "/mnt/nfs/kun/DeepJSCC/ship_trajectory_datesets",
+        "root":         os.environ.get("DMA_ROOT", "data/dma"),
         "hf_dir_a":     "track_a_short-term_Cross-domain_Datasets/dma_track_v1",
         "hf_dir_b":     "track_b_medium-term_Cross-domain_Datasets/dma/standard_track_v1",
     },
     "NOAA":    {
-        "root":         "/mnt/nfs/kun/DeepJSCC/NOAA_ship_trajectory_datasets",
+        "root":         os.environ.get("NOAA_ROOT", "data/noaa"),
         "hf_dir_a":     "track_a_short-term_Cross-domain_Datasets/noaa_track_v1",
         "hf_dir_b":     "track_b_medium-term_Cross-domain_Datasets/noaa/standard_track_v1",
     },

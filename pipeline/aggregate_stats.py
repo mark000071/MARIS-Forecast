@@ -9,6 +9,7 @@ and prints a markdown comparison table to stdout.
 """
 from __future__ import annotations
 
+import os
 import argparse
 import glob
 import json
@@ -87,8 +88,8 @@ def get(d: dict, *path):
 def main() -> int:
     p = argparse.ArgumentParser()
     p.add_argument("--root", default=".", help="parent dir containing all dataset subdirs")
-    p.add_argument("--dma-root", default="/mnt/nfs/kun/DeepJSCC/ship_trajectory_datesets")
-    p.add_argument("--noaa-root", default="/mnt/nfs/kun/DeepJSCC/NOAA_ship_trajectory_datasets")
+    p.add_argument("--dma-root", default=os.environ.get("DMA_ROOT", "data/dma"))
+    p.add_argument("--noaa-root", default=os.environ.get("NOAA_ROOT", "data/noaa"))
     p.add_argument("--piraeus-name", default="Piraeus_ship_trajectory_datasets")
     p.add_argument("--norway-name", default="norway_ship_trajectory_datasets")
     args = p.parse_args()

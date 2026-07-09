@@ -12,6 +12,7 @@ so re-runs are free.
 """
 from __future__ import annotations
 
+import os
 import argparse
 import json
 import sys
@@ -19,7 +20,7 @@ import time
 from pathlib import Path
 from urllib import request, error
 
-ROOT = Path("/mnt/nfs/kun/DeepJSCC/Agent_paper_exp_ALL_folder/Cross-domain-datasets/norway_ship_trajectory_datasets")
+ROOT = Path(os.environ.get("NORWAY_ROOT", "data/norway"))
 CACHE = ROOT / "data_raw" / "vesselfinder_cache.jsonl"
 LOG = ROOT / "logs" / f"vesselfinder_enrich_{time.strftime('%Y%m%dT%H%M%S')}.log"
 URL_TMPL = "https://www.vesselfinder.com/api/pub/click/{mmsi}"

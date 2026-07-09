@@ -8,7 +8,7 @@
   <a href="https://doi.org/10.5281/zenodo.21224009"><img alt="DOI" src="https://img.shields.io/badge/data-10.5281%2Fzenodo.21224009-blue"></a>
   <a href="https://huggingface.co/datasets/mark000071/envship_v2_datasets"><img alt="HF" src="https://img.shields.io/badge/mirror-Hugging%20Face-yellow"></a>
   <a href="LICENSE"><img alt="Code license" src="https://img.shields.io/badge/code-MIT-green"></a>
-  <a href="LICENSE-DATA.md"><img alt="Data license" src="https://img.shields.io/badge/data-CC%20BY%204.0%20(composite)-lightgrey"></a>
+  <a href="LICENSE-DATA.md"><img alt="Data license" src="https://img.shields.io/badge/data-composite%20(PSI%20%7C%20CC%20BY%20%7C%20NLOD%20%7C%20ODbL)-lightgrey"></a>
   <img alt="Python" src="https://img.shields.io/badge/python-%E2%89%A53.9-blue">
 </p>
 
@@ -180,10 +180,21 @@ AIS providers and OpenStreetMap (see [`NOTICE.md`](NOTICE.md)).
 ## Licensing
 
 - **Code** in this repository is released under the [MIT License](LICENSE).
-- **Data** on Zenodo/Hugging Face uses a composite model reflecting the upstream
-  AIS sources (CC BY 4.0, U.S. public domain, NLOD 2.0) and ODbL for the
-  OpenStreetMap-derived context. See [`LICENSE-DATA.md`](LICENSE-DATA.md) and
-  [`NOTICE.md`](NOTICE.md). Map data © OpenStreetMap contributors.
+- **Data** on Zenodo/Hugging Face uses a **composite** model — different files
+  and even different columns of one table carry different licences:
+  - Denmark (DMA) AIS → **Danish PSI Act** (act 596/2005; free reuse, no warranty,
+    no re-identification — *not* Creative Commons);
+  - United States (NOAA) AIS → **U.S. public domain**;
+  - Greece (Piraeus) AIS → **CC BY 4.0**;
+  - Norway (Kystverket) AIS → **NLOD 2.0**;
+  - all OpenStreetMap-derived context (rasters, signed-distance fields, vector
+    objects, and the OSM-derived port/fairway/TSS/consistency columns) →
+    **ODbL, with share-alike**;
+  - weather / sea-state columns → **ERA5 / ECMWF (Copernicus)** via Open-Meteo.
+
+  The authoritative **per-file / per-column mapping** is in
+  [`LICENSE-DATA.md`](LICENSE-DATA.md); attributions are in [`NOTICE.md`](NOTICE.md).
+  Map data © OpenStreetMap contributors, ODbL.
 
 ## Acknowledgements
 

@@ -10,15 +10,28 @@ authors:
   - family-names: Han
     given-names: Qilong
     affiliation: "Harbin Engineering University"
-  - family-names: Song
-    given-names: Chengjing
-    affiliation: "Harbin Engineering University"
+  - family-names: Han
+    given-names: Xiao
+    affiliation: "Yantai Research Institute, Harbin Engineering University"
   - family-names: Yao
     given-names: Jingzheng
-    affiliation: "Harbin Engineering University"
+    email: yaojingzheng@hrbeu.edu.cn
+    affiliation: "Yantai Research Institute, Harbin Engineering University"
+  - family-names: Song
+    given-names: Chengjing
+    affiliation: "Yantai Research Institute, Harbin Engineering University"
+  - family-names: Gao
+    given-names: Tianyu
+    affiliation: "Yantai Research Institute, Harbin Engineering University"
+  - family-names: Na
+    given-names: Chunrui
+    affiliation: "Yantai Research Institute, Harbin Engineering University; Nanyang Technological University"
   - family-names: Wang
     given-names: Hao
     affiliation: "Harbin Engineering University"
+  - family-names: Sun
+    given-names: Jiaying
+    affiliation: "Yantai Research Institute, Harbin Engineering University"
   - family-names: Wu
     given-names: Changmao
     affiliation: "Institute of Software, Chinese Academy of Sciences"
@@ -45,12 +58,20 @@ preferred-citation:
       given-names: Kun
     - family-names: Han
       given-names: Qilong
-    - family-names: Song
-      given-names: Chengjing
+    - family-names: Han
+      given-names: Xiao
     - family-names: Yao
       given-names: Jingzheng
+    - family-names: Song
+      given-names: Chengjing
+    - family-names: Gao
+      given-names: Tianyu
+    - family-names: Na
+      given-names: Chunrui
     - family-names: Wang
       given-names: Hao
+    - family-names: Sun
+      given-names: Jiaying
     - family-names: Wu
       given-names: Changmao
   journal: "Scientific Data"
@@ -66,8 +87,8 @@ references:
     title: "Danish Maritime Authority AIS Data (aisdk-2025-09)"
     authors:
       - name: "Danish Maritime Authority"
-    url: "https://web.ais.dk/aisdata/"
-    license: CC-BY-4.0
+    url: "https://www.dma.dk/safety-at-sea/navigational-information/ais-data"
+    notes: "Danish public-sector information under the PSI Act (act no. 596 of 24 June 2005); free reuse, provided without warranty, and may not be combined to identify persons without a permit. Not a Creative Commons licence."
   - type: dataset
     title: "NOAA / MarineCadastre AIS Data, March 2025"
     authors:
@@ -98,4 +119,4 @@ references:
       - name: "OpenStreetMap contributors"
     url: "https://www.openstreetmap.org/copyright"
     license: ODbL-1.0
-    notes: "Cartographic basis for all environmental rasters and signed-distance fields."
+    notes: "Cartographic basis for all environmental rasters, signed-distance fields, vector objects and OSM-derived scalar columns; ODbL share-alike applies (see LICENSE-DATA.md)."

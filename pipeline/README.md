@@ -2,10 +2,11 @@
 
 These scripts were used to build and audit the MARIS-Forecast release. They are
 provided as **reference implementations** to document exactly how the dataset
-was produced. Several of them carry **environment-specific absolute paths** from
-the original build machine (e.g. `/mnt/nfs/...`, a specific conda interpreter)
-and were not written for turnkey execution elsewhere — read and adapt them
-rather than running unmodified.
+was produced. Input locations are configurable through environment variables
+(`DMA_ROOT`, `NOAA_ROOT`, `NORWAY_ROOT`, `MARIS_ROOT`, `PYTHON_BIN`) with generic
+`data/<region>` defaults; because the original build also depended on cached
+OSM/reanalysis inputs and a specific software environment, these scripts are
+meant to be read and adapted rather than run unmodified end-to-end.
 
 > The primary *supported*, portable entry points for **using** the dataset are
 > the [`maris_forecast`](../maris_forecast/) package and the

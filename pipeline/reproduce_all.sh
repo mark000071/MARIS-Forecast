@@ -12,7 +12,7 @@
 #   bash scripts/reproduce_all.sh [PYTHON_BIN] [JOBS]
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-PYTHON_BIN="${1:-/mnt/nfs/kun/conda_envs/deepjscc/bin/python}"
+PYTHON_BIN="${1:-${PYTHON_BIN:-python3}}"
 JOBS="${2:-8}"
 
 echo "============================================================"
@@ -168,8 +168,8 @@ echo "[v2] (3/4) rebuild Piraeus context against 2020-01-01 OSM"
 
 echo "[v2] (4/4) Stage 17 OSM-temporal-consistency + dual-subset publish, Track A + B"
 for ds_path in \
-    "DMA:/mnt/nfs/kun/DeepJSCC/ship_trajectory_datesets" \
-    "NOAA:/mnt/nfs/kun/DeepJSCC/NOAA_ship_trajectory_datasets" \
+    "DMA:${DMA_ROOT:-data/dma}" \
+    "NOAA:${NOAA_ROOT:-data/noaa}" \
     "Piraeus:${PIR}" \
     "Norway:${NOR}"; do
   ds="${ds_path%%:*}"; root="${ds_path##*:}"
