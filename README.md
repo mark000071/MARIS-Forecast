@@ -158,14 +158,17 @@ AIS providers and OpenStreetMap (see [`NOTICE.md`](NOTICE.md)).
 @article{ma2026maris,
   title   = {A multi-region AIS dataset with temporally aligned maritime context
              for vessel trajectory forecasting},
-  author  = {Ma, Kun and Han, Qilong and Song, Chengjing and Yao, Jingzheng and
-             Wang, Hao and Wu, Changmao},
+  author  = {Ma, Kun and Han, Qilong and Han, Xiao and Yao, Jingzheng and
+             Song, Chengjing and Gao, Tianyu and Na, Chunrui and Wang, Hao and
+             Sun, Jiaying and Wu, Changmao},
   journal = {Scientific Data},
   year    = {2026}
 }
 
 @dataset{ma2026maris_data,
-  author    = {Ma, Kun},
+  author    = {Ma, Kun and Han, Qilong and Han, Xiao and Yao, Jingzheng and
+               Song, Chengjing and Gao, Tianyu and Na, Chunrui and Wang, Hao and
+               Sun, Jiaying and Wu, Changmao},
   title     = {MARIS-Forecast: a multi-region AIS trajectory dataset with
                temporally aligned maritime context for vessel trajectory forecasting},
   year      = {2026},
