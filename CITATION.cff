@@ -26,6 +26,9 @@ authors:
   - family-names: Na
     given-names: Chunrui
     affiliation: "Yantai Research Institute, Harbin Engineering University; Nanyang Technological University"
+  - family-names: Zhou
+    given-names: Ziqi
+    affiliation: "Yantai Research Institute, Harbin Engineering University"
   - family-names: Wang
     given-names: Hao
     affiliation: "Harbin Engineering University"
@@ -68,6 +71,8 @@ preferred-citation:
       given-names: Tianyu
     - family-names: Na
       given-names: Chunrui
+    - family-names: Zhou
+      given-names: Ziqi
     - family-names: Wang
       given-names: Hao
     - family-names: Sun
