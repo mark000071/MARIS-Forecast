@@ -155,29 +155,6 @@ If you use MARIS-Forecast, please cite the Data Descriptor and the Zenodo
 dataset record (see [`CITATION.cff`](CITATION.cff)), and attribute the upstream
 AIS providers and OpenStreetMap (see [`NOTICE.md`](NOTICE.md)).
 
-```bibtex
-@article{ma2026maris,
-  title   = {A multi-region AIS dataset with temporally aligned maritime context
-             for vessel trajectory forecasting},
-  author  = {Ma, Kun and Han, Qilong and Han, Xiao and Yao, Jingzheng and
-             Song, Chengjing and Gao, Tianyu and Na, Chunrui and Zhou, Ziqi and
-             Wang, Hao and Sun, Jiaying and Wu, Changmao},
-  journal = {Scientific Data},
-  year    = {2026}
-}
-
-@dataset{ma2026maris_data,
-  author    = {Ma, Kun and Han, Qilong and Han, Xiao and Yao, Jingzheng and
-               Song, Chengjing and Gao, Tianyu and Na, Chunrui and Zhou, Ziqi and
-               Wang, Hao and Sun, Jiaying and Wu, Changmao},
-  title     = {MARIS-Forecast: a multi-region AIS trajectory dataset with
-               temporally aligned maritime context for vessel trajectory forecasting},
-  year      = {2026},
-  publisher = {Zenodo},
-  version   = {1.0.0},
-  doi       = {10.5281/zenodo.21224008}
-}
-```
 
 ---
 
