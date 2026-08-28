@@ -199,24 +199,14 @@ AIS providers and OpenStreetMap (see [`NOTICE.md`](NOTICE.md)).
 
 ## Use of generative AI
 
-Anthropic Claude, accessed through the Claude Code command-line interface, was used
-in preparing this work for the following purposes: drafting, refactoring and
-documenting portions of the data-processing, verification, analysis and
-figure-generation code in this repository; composing LaTeX table and figure
-scaffolding for the manuscript; and language editing of the manuscript text.
+## AI-assisted development
 
-It was **not** used to generate, simulate, synthesise, impute or otherwise alter any
-AIS, OpenStreetMap, weather or sea-state record, and it was **not** used to produce
-any reported numerical result: every count, rate, distribution and validation metric
-in the Data Descriptor is an output of the deterministic pipeline and analysis
-scripts in this repository, executed by the authors over the released files.
-
-The `CLAUDE.md` file in this repository is a project-configuration file
-consumed by that tool and contains no data. All AI-assisted code was read, executed
-and validated by the authors; all AI-assisted text was reviewed and edited by them.
-The authors have reviewed the manuscript, code and dataset in their entirety and take
-full responsibility for their content. The same declaration appears as a dedicated
-section of the Data Descriptor.
+Anthropic Claude was used as an assistive tool for code implementation,
+refactoring, documentation, LaTeX formatting, and language editing.
+All methodological decisions, analyses, and interpretations were made by
+the authors, and all AI-assisted code was reviewed, tested, and validated
+before use. Claude was not used to generate, modify, or impute the released
+source data.
 
 ## Acknowledgements
 
