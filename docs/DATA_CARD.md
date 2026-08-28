@@ -7,7 +7,7 @@ dataset with temporally aligned maritime context for vessel trajectory
 forecasting. It covers four jurisdictions (Denmark/DMA, United States/NOAA,
 Greece/Piraeus, Norway/Kystverket) and two forecasting horizons (a short-term
 Track A and a long-horizon Track B). The dataset is archived on Zenodo
-(DOI 10.5281/zenodo.21224009) and mirrored on the Hugging Face Hub. See
+(DOI 10.5281/zenodo.21224008, v1.1.1) and mirrored on the Hugging Face Hub. See
 [`SCHEMA.md`](SCHEMA.md) for the exact on-disk layout.
 
 ## Motivation

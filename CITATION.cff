@@ -38,11 +38,11 @@ authors:
   - family-names: Wu
     given-names: Changmao
     affiliation: "Institute of Software, Chinese Academy of Sciences"
-version: "1.0.0"
+version: "1.1.1"
 date-released: 2026-07-06
 license: MIT
 repository-code: "https://github.com/mark000071/MARIS-Forecast"
-url: "https://doi.org/10.5281/zenodo.21224009"
+url: "https://doi.org/10.5281/zenodo.21224008"
 keywords:
   - "ship trajectory prediction"
   - "AIS"
@@ -83,8 +83,8 @@ preferred-citation:
   year: 2026
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.21224009
-    description: "Frozen Zenodo dataset record (v1.0.0)"
+    value: 10.5281/zenodo.21224008
+    description: "Frozen Zenodo dataset record (v1.1.1)"
 
 # Upstream AIS providers and cartographic sources — please cite alongside this work
 references:

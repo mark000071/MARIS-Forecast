@@ -1,0 +1,14 @@
+{
+ "hard_cap": "Physical-plausibility bound above the service speed of every AIS Class-A commercial class; removes decoding and position-jump artefacts only.",
+ "gap": "Well above the longest nominal Class-A dynamic reporting interval (180 s at anchor).",
+ "short_gap": "Six 20-s steps; bounds the synthetic share of any window.",
+ "grid": "Common denominator across four archives whose native median intervals span 8-89 s.",
+ "minlen_a": "Shortest segment able to supply one Track A window with prefilter margin.",
+ "minlen_b": "Shortest segment able to supply one Track B window with prefilter margin.",
+ "stride_a": "Kept short so Stage 15 has a dense pool to stratify over; the cost is heavy window overlap.",
+ "stride_b": "As above, scaled to the longer span.",
+ "span_a": "Track A (T_h,T_f)=(30,30): a benchmark design commitment, not a property of AIS.",
+ "span_b": "Track B (T_h,T_f)=(90,180): a benchmark design commitment, not a property of AIS.",
+ "soft_caps": "One class-typical margin above each class's service-speed envelope; applied by removal, not clipping.",
+ "stage15_caps": "Cohort-specific: tight where the eligible pool is large, loose where it is not."
+}

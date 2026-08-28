@@ -5,10 +5,10 @@
 </p>
 
 <p align="center">
-  <a href="https://doi.org/10.5281/zenodo.21224009"><img alt="DOI" src="https://img.shields.io/badge/data-10.5281%2Fzenodo.21224009-blue"></a>
+  <a href="https://doi.org/10.5281/zenodo.21224008"><img alt="DOI" src="https://img.shields.io/badge/data-10.5281%2Fzenodo.21224008-blue"></a>
   <a href="https://huggingface.co/datasets/mark000071/envship_v2_datasets"><img alt="HF" src="https://img.shields.io/badge/mirror-Hugging%20Face-yellow"></a>
   <a href="LICENSE"><img alt="Code license" src="https://img.shields.io/badge/code-MIT-green"></a>
-  <a href="LICENSE-DATA.md"><img alt="Data license" src="https://img.shields.io/badge/data-composite%20(PSI%20%7C%20CC%20BY%20%7C%20NLOD%20%7C%20ODbL)-lightgrey"></a>
+  <a href="LICENSE-DATA.md"><img alt="Data license" src="https://img.shields.io/badge/data-CC%20BY%204.0%20(vectors%3A%20ODbL)-green"></a>
   <img alt="Python" src="https://img.shields.io/badge/python-%E2%89%A53.9-blue">
 </p>
 
@@ -26,6 +26,7 @@ The **data itself** is archived on Zenodo (frozen, DOI-citable) and mirrored on 
 | [`examples/`](examples/) | Runnable [`quickstart.py`](examples/quickstart.py): load a leaf, run a dead-reckoning baseline, inspect aligned context. |
 | [`figures/`](figures/) | Scripts that regenerate the paper's data-driven figures (composition, geographic coverage, cross-domain transfer, environmental & social context) from the released data. |
 | [`pipeline/`](pipeline/) | Reference construction & quality-control scripts (Stage-17 OSM-temporal-consistency, historical-OSM rebuild, unified taxonomy, meteo features, artefact verification). |
+| [`scripts/analysis/`](scripts/analysis/) | Sampling-frame accounting, MMSI-level cluster bootstrap, window-overlap spectrum and the parameter-registry generator used for the Data Descriptor's Tables 5, 7 and 10 and Figure 4. |
 | [`docs/`](docs/) | [Per-sample schema](docs/SCHEMA.md), [data card](docs/DATA_CARD.md), [changelog](docs/CHANGELOG.md). |
 
 ---
@@ -34,7 +35,7 @@ The **data itself** is archived on Zenodo (frozen, DOI-citable) and mirrored on 
 
 The dataset is **not** stored in this repository. Download it from either mirror:
 
-**Zenodo (recommended, frozen & DOI-citable)** — <https://doi.org/10.5281/zenodo.21224009>
+**Zenodo (recommended, frozen & DOI-citable)** — <https://doi.org/10.5281/zenodo.21224008>
 Nine MD5-checksummed tar archives, **49.1 GB** total:
 
 | Archive | Size | Contents |
@@ -174,7 +175,7 @@ AIS providers and OpenStreetMap (see [`NOTICE.md`](NOTICE.md)).
   year      = {2026},
   publisher = {Zenodo},
   version   = {1.0.0},
-  doi       = {10.5281/zenodo.21224009}
+  doi       = {10.5281/zenodo.21224008}
 }
 ```
 
@@ -183,21 +184,39 @@ AIS providers and OpenStreetMap (see [`NOTICE.md`](NOTICE.md)).
 ## Licensing
 
 - **Code** in this repository is released under the [MIT License](LICENSE).
-- **Data** on Zenodo/Hugging Face uses a **composite** model — different files
-  and even different columns of one table carry different licences:
-  - Denmark (DMA) AIS → **Danish PSI Act** (act 596/2005; free reuse, no warranty,
-    no re-identification — *not* Creative Commons);
-  - United States (NOAA) AIS → **U.S. public domain**;
-  - Greece (Piraeus) AIS → **CC BY 4.0**;
-  - Norway (Kystverket) AIS → **NLOD 2.0**;
-  - all OpenStreetMap-derived context (rasters, signed-distance fields, vector
-    objects, and the OSM-derived port/fairway/TSS/consistency columns) →
-    **ODbL, with share-alike**;
-  - weather / sea-state columns → **ERA5 / ECMWF (Copernicus)** via Open-Meteo.
+- **Data** on Zenodo/Hugging Face is released under **CC BY 4.0**, with one
+  exception: the OpenStreetMap-derived vector geometry under
+  `context_v1*/environment/vectors/` is extracted database content and remains
+  under **ODbL 1.0 (share-alike)**, © OpenStreetMap contributors. The other
+  OSM-informed artefacts (rasters, signed-distance fields, scene descriptors,
+  port/fairway/TSS/consistency columns) are ODbL *Produced Works* released
+  under CC BY 4.0 with OSM attribution. Upstream attribution requirements
+  (DMA, NOAA, Piraeus, Kystverket, Copernicus/ECMWF, Open-Meteo) are fulfilled
+  in [`NOTICE.md`](NOTICE.md); the per-file mapping is in
+  [`LICENSE-DATA.md`](LICENSE-DATA.md). Map data © OpenStreetMap contributors.
 
-  The authoritative **per-file / per-column mapping** is in
-  [`LICENSE-DATA.md`](LICENSE-DATA.md); attributions are in [`NOTICE.md`](NOTICE.md).
-  Map data © OpenStreetMap contributors, ODbL.
+---
+
+## Use of generative AI
+
+Anthropic Claude, accessed through the Claude Code command-line interface, was used
+in preparing this work for the following purposes: drafting, refactoring and
+documenting portions of the data-processing, verification, analysis and
+figure-generation code in this repository; composing LaTeX table and figure
+scaffolding for the manuscript; and language editing of the manuscript text.
+
+It was **not** used to generate, simulate, synthesise, impute or otherwise alter any
+AIS, OpenStreetMap, weather or sea-state record, and it was **not** used to produce
+any reported numerical result: every count, rate, distribution and validation metric
+in the Data Descriptor is an output of the deterministic pipeline and analysis
+scripts in this repository, executed by the authors over the released files.
+
+The `CLAUDE.md` file in this repository is a project-configuration file
+consumed by that tool and contains no data. All AI-assisted code was read, executed
+and validated by the authors; all AI-assisted text was reviewed and edited by them.
+The authors have reviewed the manuscript, code and dataset in their entirety and take
+full responsibility for their content. The same declaration appears as a dedicated
+section of the Data Descriptor.
 
 ## Acknowledgements
 

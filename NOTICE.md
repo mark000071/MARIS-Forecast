@@ -31,11 +31,13 @@ release, or product that builds on this benchmark.
 > distributed by Kystverket (Kystdatahuset). https://kystdatahuset.no/
 
 ### OpenStreetMap (environmental rasters, signed-distance fields, vectors, OSM-derived columns)
-> Map data &copy; OpenStreetMap contributors, available under the Open
-> Database License (ODbL). https://www.openstreetmap.org/copyright
-> All OSM-derived artefacts are ODbL and carry the ODbL **share-alike**
-> obligation — see [`LICENSE-DATA.md`](LICENSE-DATA.md), Section 3, for the
-> exact list of ODbL files and columns.
+> Map data &copy; OpenStreetMap contributors, under the Open Database License
+> (ODbL). https://www.openstreetmap.org/copyright
+> The extracted vector geometry under `context_v1*/environment/vectors/` is a
+> Derivative Database and remains **ODbL 1.0 (share-alike)**; the rasters,
+> signed-distance fields, scene descriptors and OSM-derived columns are
+> Produced Works released under CC BY 4.0 with this attribution. See
+> [`LICENSE-DATA.md`](LICENSE-DATA.md), Section 3.
 
 ### Geofabrik historical extracts
 > Historical OSM data (e.g. `greece-200101.osm.pbf`) is sourced from
@@ -63,7 +65,7 @@ licence mapping is in [`LICENSE-DATA.md`](LICENSE-DATA.md).
 | NOAA    | 2025-03           | NOAA / MarineCadastre       | U.S. public domain |
 | Piraeus | 2019-01..2019-12  | Tritsarolis et al. (Zenodo) | CC BY 4.0 |
 | Norway  | 2025-08..2025-09  | Kystverket                  | NLOD 2.0 |
-| Environmental context | — | OpenStreetMap / Geofabrik   | **ODbL (share-alike)** |
+| Environmental context | — | OpenStreetMap / Geofabrik   | ODbL upstream; released as CC BY 4.0 Produced Works, except `vectors/` (**ODbL, share-alike**) |
 | Weather & sea state   | — | ERA5 / ECMWF WAM via Open-Meteo | Copernicus / ECMWF terms |
 
 The four AIS entries are verified from the raw filenames and the first-row
