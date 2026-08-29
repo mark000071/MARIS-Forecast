@@ -178,8 +178,8 @@ AIS providers and OpenStreetMap (see [`NOTICE.md`](NOTICE.md)).
 
 ## AI-assisted development
 
-Anthropic Claude was used as an assistive tool for code implementation,
-refactoring, documentation, LaTeX formatting, and language editing.
+Anthropic Claude was used as an assistive tool for part of code implementation,
+refactoring, documentation.
 All methodological decisions, analyses, and interpretations were made by
 the authors, and all AI-assisted code was reviewed, tested, and validated
 before use. Claude was not used to generate, modify, or impute the released
